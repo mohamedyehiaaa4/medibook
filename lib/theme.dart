@@ -13,7 +13,9 @@ const errorStyle = TextStyle(color: Colors.red);
 const pagePadding = EdgeInsets.all(16);
 
 ThemeData buildTheme() {
-  final rounded8 = RoundedRectangleBorder(borderRadius: BorderRadius.circular(8));
+  final rounded8 = RoundedRectangleBorder(
+    borderRadius: BorderRadius.circular(8),
+  );
   return ThemeData(
     colorScheme: ColorScheme.fromSeed(
       seedColor: teal,
@@ -41,8 +43,14 @@ ThemeData buildTheme() {
         shape: rounded8,
       ),
     ),
-    inputDecorationTheme: const InputDecorationTheme(
-      errorStyle: errorStyle,
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style: OutlinedButton.styleFrom(
+        foregroundColor: teal,
+        side: const BorderSide(color: teal),
+        minimumSize: const Size.fromHeight(48),
+        shape: rounded8,
+      ),
     ),
+    inputDecorationTheme: const InputDecorationTheme(errorStyle: errorStyle),
   );
 }

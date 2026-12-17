@@ -5,6 +5,7 @@ import '../models/appointment.dart';
 import '../variant.dart';
 
 class SqfliteAppointmentStore implements AppointmentStore {
+    
   SqfliteAppointmentStore({DatabaseFactory? factory, String? path})
     : _factory = factory ?? databaseFactory,
       _path = path;
