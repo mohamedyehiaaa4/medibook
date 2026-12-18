@@ -20,19 +20,17 @@ class _DoctorsScreenState extends State<DoctorsScreen> {
   String? _error;
   bool _loading = true;
 
-  // ---- Lifecycle ----------------------------------------------------------
-
+ 
   @override
   void initState() {
     super.initState();
     _loadDoctors();
   }
 
-  // ---- Actions ------------------------------------------------------------
+  
 
   Future<void> _loadDoctors() async {
-    // Skipped on the first load: _loading already starts true, and
-    // setState isn't allowed inside initState.
+    
     if (!_loading) {
       setState(() {
         _loading = true;
@@ -80,8 +78,7 @@ class _DoctorsScreenState extends State<DoctorsScreen> {
     ),
   );
 
-  // ---- UI -----------------------------------------------------------------
-
+  
   @override
   Widget build(BuildContext context) {
     final email = ServiceScope.of(context).auth.currentEmail ?? '';

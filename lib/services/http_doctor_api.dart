@@ -13,7 +13,7 @@ class HttpDoctorApi implements DoctorApi {
   @override
   Future<List<Doctor>> fetchDoctors() async {
     final res = await _client.get(
-      Uri.parse('https://jsonplaceholder.typicode.com/users'),
+      Uri.parse('https://api.npoint.io/d5efefdc4ac87721263d'),
     );
     if (res.statusCode != 200) {
       throw Exception('Failed to load doctors (${res.statusCode})');
