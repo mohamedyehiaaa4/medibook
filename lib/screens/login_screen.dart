@@ -20,7 +20,7 @@ class _LoginScreenState extends State<LoginScreen> {
   bool _busy = false;
 
   Future<void> _submit({required bool register}) async {
-    
+
     final auth = ServiceScope.of(context).auth;
     final email = _emailController.text.trim();
     final password = _passwordController.text;
@@ -56,6 +56,10 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (ServiceScope.of(context).auth.currentEmail != null) {
+      return const DoctorsScreen();
+    }
+
     return Scaffold(
       body: SafeArea(
         child: ListView(
