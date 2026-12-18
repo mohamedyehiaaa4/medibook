@@ -1,6 +1,8 @@
+// I, Mohamed Yehia Zakaria (22p0064), did this exam alone, without help from other students, and used AI only as allowed in section 8.1 and declared in my AI chat history.
+
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
-import 'package:sqflite/sqflite.dart';
+
 
 import 'app.dart';
 import 'data/sqflite_appointment_store.dart';
@@ -15,9 +17,7 @@ Future<void> main() async {
   runApp(MediBookApp(
     auth: FirebaseAuthService(),
     api: HttpDoctorApi(),
-    store: SqfliteAppointmentStore(
-      factory: databaseFactory,
-      path: '${await getDatabasesPath()}/medibook.db',
-    ),
+    store: SqfliteAppointmentStore(),
+    
   ));
 }
