@@ -144,7 +144,6 @@ class _BookingScreenState extends State<BookingScreen> {
                   controller: _patientController,
                   decoration: const InputDecoration(
                     labelText: 'Patient name',
-                    prefixIcon: Icon(Icons.person_outline),
                     border: OutlineInputBorder(),
                   ),
                   validator: validatePatientName,
@@ -156,7 +155,6 @@ class _BookingScreenState extends State<BookingScreen> {
                   keyboardType: TextInputType.phone,
                   decoration: const InputDecoration(
                     labelText: 'Phone number',
-                    prefixIcon: Icon(Icons.phone_outlined),
                     border: OutlineInputBorder(),
                   ),
                   validator: validatePhone,
@@ -169,7 +167,6 @@ class _BookingScreenState extends State<BookingScreen> {
                   onTap: _pickDate,
                   decoration: const InputDecoration(
                     labelText: 'Date',
-                    prefixIcon: Icon(Icons.calendar_today_outlined),
                     border: OutlineInputBorder(),
                   ),
                   validator: validateDate,
@@ -182,7 +179,6 @@ class _BookingScreenState extends State<BookingScreen> {
                   onTap: _pickTime,
                   decoration: const InputDecoration(
                     labelText: 'Time',
-                    prefixIcon: Icon(Icons.access_time_outlined),
                     border: OutlineInputBorder(),
                   ),
                   validator: validateTime,
